@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :89: for Floccus bookmark sync browser extension -->
+<!--- highestId :90: for Floccus bookmark sync browser extension -->
 
 <bookmark href="https://www.bilibili.com/" id="1">
   <title>哔哩哔哩 (゜-゜)つロ 干杯~-bilibili</title>
@@ -172,6 +172,9 @@
   </bookmark>
   <bookmark href="https://app.unlimitedai.chat/zh" id="89">
     <title>Unlimited AI Chat - 无限制的AI | 无需登录 | 永久免费</title>
+  </bookmark>
+  <bookmark href="https://rahoo.online/" id="90">
+    <title>封面生成器</title>
   </bookmark>
 </folder>
 <folder id="8">
