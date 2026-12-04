@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :91: for Floccus bookmark sync browser extension -->
+<!--- highestId :93: for Floccus bookmark sync browser extension -->
 
 <bookmark href="https://www.bilibili.com/" id="1">
   <title>哔哩哔哩 (゜-゜)つロ 干杯~-bilibili</title>
@@ -73,6 +73,9 @@
   </bookmark>
   <bookmark href="https://www.curseforge.com/minecraft/mc-mods/living-wind" id="86">
     <title>Living Wind - Minecraft Mods - CurseForge</title>
+  </bookmark>
+  <bookmark href="https://frutigeraeroarchive.org/" id="92">
+    <title>Frutiger Aero Archive</title>
   </bookmark>
 </folder>
 <folder id="7">
@@ -178,6 +181,9 @@
   </bookmark>
   <bookmark href="https://modrinth.com/mod/distant-horizons-seedgen" id="91">
     <title>Distant Horizons SeedGen - Minecraft Mod</title>
+  </bookmark>
+  <bookmark href="https://mctitlegenerator.com/" id="93">
+    <title>Minecraft Title Generator - Make Minecraft Style 3D Titles</title>
   </bookmark>
 </folder>
 <folder id="8">
