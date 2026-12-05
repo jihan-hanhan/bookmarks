@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :93: for Floccus bookmark sync browser extension -->
+<!--- highestId :94: for Floccus bookmark sync browser extension -->
 
 <bookmark href="https://www.bilibili.com/" id="1">
   <title>哔哩哔哩 (゜-゜)つロ 干杯~-bilibili</title>
@@ -184,6 +184,9 @@
   </bookmark>
   <bookmark href="https://mctitlegenerator.com/" id="93">
     <title>Minecraft Title Generator - Make Minecraft Style 3D Titles</title>
+  </bookmark>
+  <bookmark href="https://iconify.design/" id="94">
+    <title>Iconify Design: All popular icon sets, one framework.</title>
   </bookmark>
 </folder>
 <folder id="8">
