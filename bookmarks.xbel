@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :96: for Floccus bookmark sync browser extension -->
+<!--- highestId :97: for Floccus bookmark sync browser extension -->
 
 <bookmark href="https://www.bilibili.com/" id="1">
   <title>哔哩哔哩 (゜-゜)つロ 干杯~-bilibili</title>
@@ -79,6 +79,9 @@
   </bookmark>
   <bookmark href="https://parsedock.kitt.tools/douyin" id="95">
     <title>抖音视频下载与解析 · ParseDock</title>
+  </bookmark>
+  <bookmark href="https://bbs.minekuai.com/" id="97">
+    <title>麦块社区 - 我的世界玩家社区|玩家论坛/整合包模组地图下载/联机大厅</title>
   </bookmark>
 </folder>
 <folder id="7">
